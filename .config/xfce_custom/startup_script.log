@@ -1,0 +1,9 @@
+Thu May 28 19:43:28 UTC 2026 root START
+total 36K
+drwxr-xr-x  2 root root 4.0K May 28 19:43 .
+drwx------ 21 root root 4.0K May 28 19:43 ..
+-rwxr-xr-x  1 root root  466 May 28 19:43 INFO
+-rwxr-xr-x  1 root root 9.3K May 28 19:43 firefox.desktop
+-rwxr-xr-x  1 root root  479 May 28 19:43 florence.desktop
+-rwxr-xr-x  1 root root 4.9K May 28 19:43 xfce-terminal.desktop
+Thu May 28 19:43:30 UTC 2026 root STOP
